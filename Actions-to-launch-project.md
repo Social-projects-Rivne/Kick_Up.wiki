@@ -1,4 +1,4 @@
-**## Remember check branch you are on;**
+## Remember check branch you are on;
 ## Front end:
 * Navigate to project root folder;
 * Navigate ./client folder;
