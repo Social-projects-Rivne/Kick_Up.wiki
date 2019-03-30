@@ -8,7 +8,7 @@
 * Then run `yarn run start`
 * Front should be accessed at http://localhost:3000/
 
-## Back changes
+## Back end:
 Navigate to project root folder;
 * Navigate ./server folder;
 * Run command `npm i`
