@@ -12,7 +12,9 @@
 Navigate to project root folder;
 * Navigate ./server folder;
 * Run command `npm i`
-* Run command `yarn run knex migrate:make up` (init db)
-* Run command `yarn run knex migrate:latest` (start migrations)
+* Install docker https://www.docker.com/products/docker-desktop
+* Run command `make up` (init db)
+* If no knex, install globally
+* Run command `knex migrate:latest` (start migrations)
 * Run command `knex seed:run` (start seed)
 * Run command `npm start` (launches project)
