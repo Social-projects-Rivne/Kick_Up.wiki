@@ -1,4 +1,4 @@
 ## 1.  Libreries for UI : ? (voting collapsed)
-## 2. Placing .scss-files: 
+## 2. Placing .scss-files, /fonts etc: 
 * global files ==> src/styles;
-* for every component ==> in every component;
+* .scss-file for every component ==> in every component;
